@@ -1,21 +1,26 @@
 # Feature-Rich Todo List UI
 
 ## Overview
-Static responsive Todo List UI built using HTML5 and CSS3.
+This project is a static Todo List application UI built using HTML5 and CSS3.
 
-## Technologies
+## Features
+- Header with task summary and user greeting
+- Task input section
+- Priority and due date controls
+- Filter tabs
+- Task list with priority badges
+- Footer summary section
+- Bottom navigation
+- Responsive design
+
+## Technologies Used
 - HTML5
 - CSS3
 
-## Features
-- Responsive layout
-- Task management interface
-- Priority badges
-- Filter tabs
-- Footer summary
-- Bottom navigation
-
 ## Responsive Breakpoints
-- Mobile ≤480px
-- Tablet ≤768px
-- Desktop ≥1024px
+- Mobile (≤480px)
+- Tablet (≤768px)
+- Desktop (≥1024px)
+
+## Approach
+The interface was built using semantic HTML and modern CSS techniques including Flexbox, Grid, and CSS variables. No JavaScript or external frameworks were used.
